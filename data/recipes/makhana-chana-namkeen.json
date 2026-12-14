@@ -1,0 +1,106 @@
+{
+  "$schema": "../../schema/recipe.schema.json",
+  "format": 3,
+  "slug": "makhana-chana-namkeen",
+  "category": "snack",
+  "title": "Makhana Chana Namkeen",
+  "subtitle": "A crunchy air-fried mix of fox nuts, roasted chana, nuts and seeds.",
+  "badges": [
+    "Jain Vegetarian",
+    "Toddler-adapted"
+  ],
+  "labels": [
+    "Air fryer · Snack"
+  ],
+  "meta": [
+    "Cook: 10 min",
+    "Makes ~3 cups",
+    "Keeps 2 weeks"
+  ],
+  "protein": "~6–7g protein per ½ cup (chana, peanuts, pumpkin seeds, almonds)",
+  "nightPrep": null,
+  "ingredientGroups": [
+    {
+      "label": "Nuts (go in first)",
+      "items": [
+        {"id": "peanuts", "name": "Raw peanuts", "short": "peanuts", "amount": "¼ cup", "portions": {"toddler": "1 tsp", "main": "rest"}},
+        {"id": "almonds", "name": "Almonds", "short": "almonds", "amount": "3 tbsp", "portions": {"toddler": "1 tsp", "main": "rest"}},
+        {"id": "cashews", "name": "Cashews", "short": "cashews", "amount": "3 tbsp"},
+        {"id": "ghee", "name": "Desi ghee", "short": "ghee", "amount": "1–1½ tsp", "portions": {"nuts": "½ tsp", "light": "½–1 tsp"}}
+      ]
+    },
+    {
+      "label": "Light ingredients (go in second)",
+      "items": [
+        {"id": "makhana", "name": "Makhana (fox nuts)", "short": "makhana", "amount": "1 cup", "portions": {"toddler": "¼ cup", "main": "rest"}},
+        {"id": "chana", "name": "Roasted chana", "short": "roasted chana", "amount": "½ cup"},
+        {"id": "poha", "name": "Thin poha (patla / nylon)", "short": "thin poha", "amount": "½ cup"},
+        {"id": "pumpkin", "name": "Pumpkin seeds", "short": "pumpkin seeds", "amount": "3 tbsp"},
+        {"id": "curry-leaves", "name": "Fresh curry leaves, patted dry", "short": "curry leaves", "amount": "10–12"},
+        {"id": "turmeric", "name": "Turmeric", "short": "turmeric", "amount": "a pinch"}
+      ]
+    },
+    {
+      "label": "After air frying",
+      "items": [
+        {"id": "raisins", "name": "Black raisins", "short": "black raisins", "amount": "3 tbsp", "portions": {"toddler": "1 tsp", "main": "rest"}},
+        {"id": "salt", "name": "Salt", "short": "salt", "amount": "½ tsp"},
+        {"id": "chili", "name": "Red chili powder", "short": "red chili powder", "amount": "½ tsp"},
+        {"id": "chaat", "name": "Chaat masala", "short": "chaat masala", "amount": "½ tsp"},
+        {"id": "black-salt", "name": "Black salt, optional", "short": "black salt", "amount": "a pinch"}
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "step",
+      "title": "Air fry the nuts",
+      "items": [
+        "Line the Ninja Crispi glass container with parchment paper",
+        "Add {@peanuts:main}, {@almonds:main}, {@peanuts:toddler|her peanuts}, {@almonds:toddler|her almonds} and {@cashews} with {@ghee:nuts}; toss",
+        "Air fry at 330°F for {4 min}",
+        "Stir once at {2 min}"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Add the light ingredients",
+      "items": [
+        "Add {@makhana:main}, {@makhana:toddler|her makhana}, {@chana}, {@poha}, {@pumpkin} and {@curry-leaves}",
+        "Add {@turmeric} and {@ghee:light}; toss well so the flakes are coated and don't fly around",
+        "Air fry at 330°F for {4–5 min}, stirring every {2 min}",
+        "Stop when the makhana snaps cleanly and the flakes are crisp; pull early if the cashews are browning"
+      ]
+    },
+    {
+      "type": "toddler",
+      "label": "Toddler — pull portion here (before salt and chili)",
+      "items": [
+        "Take out {@makhana:toddler}, {@peanuts:toddler} and {@almonds:toddler}",
+        "Cool, then grind the peanuts and almonds to a fine powder; crush the makhana into small pieces",
+        "Finely chop {@raisins:toddler} and toss everything together",
+        "No whole nuts, chana or raisins for her (choking risk); sit with her while she eats"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Season, cool and store",
+      "items": [
+        "While still warm, add {@salt}, {@chili}, {@chaat} and {@black-salt} to the adult mix; toss",
+        "Spread on a plate and cool completely; it crisps further as it cools",
+        "Stir in {@raisins:main} once cool",
+        "Store in an airtight glass jar for up to 2 weeks"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "The Crispi runs hot, so stay at 330°F and check early. Raisins burn and spices scorch in the air fryer, which is why both go in after. For 2× or 3×, air fry in batches."
+    }
+  ],
+  "tags": [
+    "Quick",
+    "Air fryer"
+  ],
+  "added": "2026-12-14"
+}
