@@ -27,21 +27,13 @@
           "id": "peanuts",
           "name": "Raw peanuts",
           "short": "peanuts",
-          "amount": "¼ cup",
-          "portions": {
-            "toddler": "1 tbsp",
-            "main": "rest"
-          }
+          "amount": "¼ cup"
         },
         {
           "id": "almonds",
           "name": "Almonds",
           "short": "almonds",
-          "amount": "3 tbsp",
-          "portions": {
-            "toddler": "2 tsp",
-            "main": "rest"
-          }
+          "amount": "3 tbsp"
         },
         {
           "id": "cashews",
@@ -56,8 +48,7 @@
           "amount": "1–1½ tsp",
           "portions": {
             "nuts": "½ tsp",
-            "light": "½–1 tsp",
-            "toddler": "a drop"
+            "light": "½–1 tsp"
           }
         }
       ]
@@ -69,11 +60,7 @@
           "id": "makhana",
           "name": "Makhana (fox nuts)",
           "short": "makhana",
-          "amount": "1 cup",
-          "portions": {
-            "toddler": "¼ cup",
-            "main": "rest"
-          }
+          "amount": "1 cup"
         },
         {
           "id": "chana",
@@ -114,11 +101,7 @@
           "id": "raisins",
           "name": "Black raisins",
           "short": "black raisins",
-          "amount": "3 tbsp",
-          "portions": {
-            "toddler": "1 tsp",
-            "main": "rest"
-          }
+          "amount": "3 tbsp"
         },
         {
           "id": "salt",
@@ -128,9 +111,9 @@
         },
         {
           "id": "chili",
-          "name": "Red chili powder",
+          "name": "Red chili powder, mild",
           "short": "red chili powder",
-          "amount": "½ tsp"
+          "amount": "¼ tsp"
         },
         {
           "id": "chaat",
@@ -149,22 +132,11 @@
   ],
   "method": [
     {
-      "type": "toddler",
-      "label": "Toddler — pull her portion first (raw, before anything is air fried)",
-      "items": [
-        "Set aside {@peanuts:toddler}, {@almonds:toddler} and {@makhana:toddler} raw, plus {@raisins:toddler}",
-        "Heat a small pan on low; dry roast the peanuts and almonds {2 min}",
-        "Add the makhana and {@ghee:toddler}; toss {2 min} until crisp",
-        "Off the heat, stir in the raisins; cool — no salt, chili or chaat masala for her",
-        "Everything stays whole, as she eats it now"
-      ]
-    },
-    {
       "type": "step",
       "title": "Air fry the nuts",
       "items": [
         "Line the Ninja Crispi glass container with parchment paper",
-        "Add {@peanuts:main}, {@almonds:main}, {@peanuts:toddler|her peanuts}, {@almonds:toddler|her almonds} and {@cashews} with {@ghee:nuts}; toss",
+        "Add {@peanuts}, {@almonds} and {@cashews} with {@ghee:nuts}; toss",
         "Air fry at 330°F for {4 min}",
         "Stir once at {2 min}"
       ]
@@ -173,10 +145,18 @@
       "type": "step",
       "title": "Add the light ingredients",
       "items": [
-        "Add {@makhana:main}, {@makhana:toddler|her makhana}, {@chana}, {@poha}, {@pumpkin} and {@curry-leaves}",
+        "Add {@makhana}, {@chana}, {@poha}, {@pumpkin} and {@curry-leaves}",
         "Add {@turmeric} and {@ghee:light}; toss well so the flakes are coated and don't fly around",
         "Air fry at 330°F for {4–5 min}, stirring every {2 min}",
         "Stop when the makhana snaps cleanly and the flakes are crisp; pull early if the cashews are browning"
+      ]
+    },
+    {
+      "type": "toddler",
+      "label": "Toddler — same mix, no separate portion",
+      "items": [
+        "No separate portion: she eats the same mix, with the chili kept mild in the next step",
+        "Nuts, makhana and raisins are fine whole for her"
       ]
     },
     {
@@ -185,14 +165,14 @@
       "items": [
         "While still warm, add {@salt}, {@chili}, {@chaat} and {@black-salt} to the adult mix; toss",
         "Spread on a plate and cool completely; it crisps further as it cools",
-        "Stir in {@raisins:main} once cool",
+        "Stir in {@raisins} once cool",
         "Store in an airtight glass jar for up to 2 weeks"
       ]
     },
     {
       "type": "tip",
       "label": "Tip",
-      "text": "The Crispi runs hot, so stay at 330°F and check early. Raisins burn and spices scorch in the air fryer, which is why both go in after. Her portion is cooked separately, so nothing needs sorting out of the finished mix. For 2× or 3×, air fry in batches."
+      "text": "The Crispi runs hot, so stay at 330°F and check early. Raisins burn and spices scorch in the air fryer, which is why both go in after. For more heat, add extra chili powder to your own bowl at serving. For 2× or 3×, air fry in batches."
     }
   ],
   "tags": [
