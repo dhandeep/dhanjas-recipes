@@ -1,0 +1,205 @@
+{
+  "$schema": "https://recipes.dhanjas.com/schema/recipe.schema.json",
+  "format": 3,
+  "slug": "masala-chai-overnight-oats",
+  "category": "breakfast",
+  "title": "Masala Chai Overnight Oats",
+  "subtitle": "Spiced tea oats under a saffron yogurt cream.",
+  "badges": [
+    "Jain Vegetarian",
+    "Toddler-adapted"
+  ],
+  "labels": [
+    "Oats · Make-ahead"
+  ],
+  "meta": [
+    "Night before: 10 min",
+    "Soak: 6 hrs or overnight",
+    "Makes 2 adult jars + 1 toddler jar"
+  ],
+  "protein": "~25g protein per adult jar (yogurt + milk + whey)",
+  "nightPrep": null,
+  "ingredientGroups": [
+    {
+      "label": "Oat base",
+      "items": [
+        {
+          "id": "oats",
+          "name": "Rolled oats",
+          "short": "oats",
+          "amount": "¾ cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "chia",
+          "name": "Chia seeds",
+          "short": "chia seeds",
+          "amount": "3½ tsp",
+          "portions": {
+            "toddler": "½ tsp",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "milk",
+          "name": "Milk",
+          "short": "milk",
+          "amount": "¾ cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "yogurt",
+          "name": "Thick Greek yogurt",
+          "short": "yogurt",
+          "amount": "1 cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "base": "½ cup",
+            "topping": "¼ cup"
+          }
+        },
+        {
+          "id": "whey",
+          "name": "Unflavored whey protein",
+          "short": "whey",
+          "amount": "30g"
+        },
+        {
+          "id": "honey",
+          "name": "Honey",
+          "short": "honey",
+          "amount": "2 tbsp",
+          "portions": {
+            "toddler": "1 tsp",
+            "base": "4 tsp",
+            "topping": "1 tsp"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Chai and saffron",
+      "items": [
+        {
+          "id": "tea",
+          "name": "Strong black tea, cooled",
+          "short": "tea",
+          "amount": "6 tbsp"
+        },
+        {
+          "id": "saffron",
+          "name": "Saffron strands",
+          "short": "saffron",
+          "amount": "8–10"
+        },
+        {
+          "id": "warm-milk",
+          "name": "Warm milk, for saffron",
+          "short": "warm milk",
+          "amount": "½ cup"
+        },
+        {
+          "id": "cinnamon",
+          "name": "Cinnamon powder",
+          "short": "cinnamon",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "cardamom",
+          "name": "Cardamom powder",
+          "short": "cardamom",
+          "amount": "¼ tsp",
+          "portions": {
+            "main": "¼ tsp",
+            "toddler": "a tiny pinch"
+          }
+        },
+        {
+          "id": "ginger",
+          "name": "Dry ginger powder",
+          "short": "dry ginger",
+          "amount": "a pinch"
+        }
+      ]
+    },
+    {
+      "label": "Garnish",
+      "items": [
+        {
+          "id": "pistachios",
+          "name": "Pistachios, chopped",
+          "short": "pistachios",
+          "amount": "2 tsp",
+          "portions": {
+            "main": "2 tsp",
+            "toddler": "a pinch"
+          }
+        },
+        {
+          "id": "almonds",
+          "name": "Almond slivers",
+          "short": "almonds",
+          "amount": "2 tsp"
+        },
+        {
+          "id": "banana",
+          "name": "Ripe banana, mashed (toddler)",
+          "short": "ripe banana",
+          "amount": "2 tbsp",
+          "portions": {
+            "toddler": "2 tbsp"
+          }
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "amount": "a pinch"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "toddler",
+      "label": "Toddler — make her jar first (caffeine-free, no whey)",
+      "items": [
+        "Mix {@oats:toddler}, {@chia:toddler} and {@milk:toddler}",
+        "Stir in {@yogurt:toddler}, {@banana:toddler|banana}, {@honey:toddler} and {@cardamom:toddler}",
+        "Cover and chill; top with {@pistachios:toddler|finely ground pistachios} in the morning"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Soak saffron and mix the base",
+      "items": [
+        "Soak {@saffron} in {@warm-milk} for 10 min; set aside {=¼ cup} of it for the topping",
+        "Whisk {@whey} into {@milk:main} until smooth",
+        "Stir in {@oats:main}, {@chia:main}, {@yogurt:base} and {@honey:base}",
+        "Add {@tea}, {@cinnamon}, {@cardamom:main}, {@ginger}, {@salt} and the rest of the golden infusion",
+        "Divide between two jars, cover and chill at least 6 hrs"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Top and serve",
+      "items": [
+        "Whisk {@yogurt:topping} with {@honey:topping} and the reserved golden infusion",
+        "Spread over each jar",
+        "Scatter {@pistachios:main} and {@almonds}",
+        "Eat within 3 days; add the topping on the day"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "Brew the tea very strong and cool it fully, or the oats taste flat."
+    }
+  ]
+}

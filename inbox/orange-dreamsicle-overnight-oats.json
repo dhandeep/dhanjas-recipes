@@ -1,0 +1,177 @@
+{
+  "$schema": "https://recipes.dhanjas.com/schema/recipe.schema.json",
+  "format": 3,
+  "slug": "orange-dreamsicle-overnight-oats",
+  "category": "breakfast",
+  "title": "Orange Dreamsicle Overnight Oats",
+  "subtitle": "Creamy orange oats topped with sliced almonds.",
+  "badges": [
+    "Jain Vegetarian",
+    "Toddler-adapted"
+  ],
+  "labels": [
+    "Oats · Make-ahead"
+  ],
+  "meta": [
+    "Night before: 10 min",
+    "Soak: 6 hrs or overnight",
+    "Makes 2 adult jars + 1 toddler jar"
+  ],
+  "protein": "~30g protein per adult jar (mostly whey)",
+  "nightPrep": null,
+  "ingredientGroups": [
+    {
+      "label": "Oat base",
+      "items": [
+        {
+          "id": "oats",
+          "name": "Rolled oats",
+          "short": "oats",
+          "amount": "¾ cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "chia",
+          "name": "Chia seeds",
+          "short": "chia seeds",
+          "amount": "3½ tsp",
+          "portions": {
+            "toddler": "½ tsp",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "juice",
+          "name": "Orange juice",
+          "short": "orange juice",
+          "amount": "1¼ cups",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest",
+            "garnish": "a splash"
+          }
+        },
+        {
+          "id": "yogurt",
+          "name": "Thick Greek yogurt",
+          "short": "yogurt",
+          "amount": "9 tbsp",
+          "portions": {
+            "toddler": "3 tbsp",
+            "main": "rest"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Flavor",
+      "items": [
+        {
+          "id": "whey",
+          "name": "Unflavored whey protein",
+          "short": "whey",
+          "amount": "2 scoops"
+        },
+        {
+          "id": "honey",
+          "name": "Honey",
+          "short": "honey",
+          "amount": "7 tsp",
+          "portions": {
+            "toddler": "1 tsp",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "amount": "½ tsp"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "amount": "a pinch"
+        }
+      ]
+    },
+    {
+      "label": "Topping",
+      "items": [
+        {
+          "id": "almonds",
+          "name": "Sliced almonds",
+          "short": "almonds",
+          "amount": "2 tbsp",
+          "portions": {
+            "main": "2 tbsp",
+            "toddler": "a pinch"
+          }
+        },
+        {
+          "id": "zest",
+          "name": "Orange zest",
+          "short": "orange zest",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "segments",
+          "name": "Orange segments, chopped",
+          "short": "orange segments",
+          "amount": "½ cup",
+          "portions": {
+            "toddler": "2 tbsp",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "cardamom",
+          "name": "Cardamom powder",
+          "short": "cardamom",
+          "amount": "a pinch"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "toddler",
+      "label": "Toddler — make her jar first (no whey)",
+      "items": [
+        "Mix {@oats:toddler}, {@chia:toddler} and {@juice:toddler}",
+        "Stir in {@yogurt:toddler} and {@honey:toddler}; cover and chill",
+        "In the morning top with {@segments:toddler} and {@almonds:toddler|finely ground almonds}"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Mix and chill",
+      "items": [
+        "Whisk {@whey} into {@yogurt:main} until smooth",
+        "Add {@juice:main} a little at a time, whisking",
+        "Stir in {@oats:main}, {@chia:main}, {@honey:main}",
+        "Add {@vanilla}, {@salt}, {@cardamom} and {@zest}",
+        "Divide between two jars, cover and chill at least 6 hrs"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Serve",
+      "items": [
+        "Stir each jar well",
+        "Top with {@segments:main}",
+        "Scatter {@almonds:main}",
+        "Spoon over {@juice:garnish}"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "Remove all white pith and seeds from the segments. Best within 2 days, as the citrus turns slightly bitter."
+    }
+  ]
+}
