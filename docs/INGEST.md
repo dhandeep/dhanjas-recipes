@@ -73,6 +73,10 @@ self-contained v2 file with the stylesheet inlined, identical in structure to wh
 the prompt produces. Use it for sharing a single file or keeping Drive in sync.
 `--format json` / `jsonld` / `all` gives the house JSON or schema.org versions.
 
+## Photos
+
+Every published recipe gets a photo: see [`PHOTOS.md`](PHOTOS.md).
+
 ## The recipe prompt
 
 [`RECIPE-PROMPT.md`](RECIPE-PROMPT.md) is the full prompt for the Claude project that

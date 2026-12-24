@@ -3,7 +3,8 @@
 Static GitHub Pages site. Recipes live as JSON in `data/recipes/`; `tools/recipes.py`
 generates `index.html` and the `<slug>.html` recipe pages. Generated files are
 git-ignored: the Recipes workflow builds, checks and deploys them to Pages. Read `docs/RECIPE-FORMAT.md` before
-touching recipe data and `docs/INGEST.md` for the publishing flow.
+touching recipe data, `docs/INGEST.md` for the publishing flow and `docs/PHOTOS.md` for
+recipe photos (every published recipe gets one).
 
 ## Rules
 
@@ -38,3 +39,7 @@ step line that uses an ingredient says how much. In format 3 that's a reference
 `{from Step 1}` or "to taste". `validate` enforces both. `{=…}` marks an amount that
 must never scale. When fixing a recipe that fails this, derive amounts from the
 recipe's own numbers and tell the user what you changed.
+
+## Photos
+
+After a recipe is published, follow `docs/PHOTOS.md` without being asked.
