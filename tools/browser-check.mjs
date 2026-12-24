@@ -48,7 +48,7 @@ const held = readdirSync(join(ROOT, 'data/recipes')).filter(f => f.endsWith('.js
 const recipes = Object.fromEntries(slugs.map(s => [s, JSON.parse(readFileSync(join(ROOT, 'data/recipes', s + '.json'), 'utf8'))]));
 
 // ---- static server for the repo root (behaves like GitHub Pages) ----
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp' };
 const server = createServer((req, res) => {
   let path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (path.endsWith('/')) path += 'index.html';
@@ -115,8 +115,8 @@ for (const slug of slugs) {
     //     sub-pixel, which is invisible but not pixel-identical.)
     const sp = await page(viewport, errors);
     await sp.goto(`${BASE}/export/${slug}.html`);
-    await sp.addStyleTag({ content: '.site-nav{display:none!important}' });
-    await p.addStyleTag({ content: '.site-nav{display:none!important}' });
+    await sp.addStyleTag({ content: '.site-nav,.hero-photo{display:none!important}' });
+    await p.addStyleTag({ content: '.site-nav,.hero-photo{display:none!important}' });
     const boxes = pg => pg.evaluate(() => [...document.querySelectorAll(
       '.site-header, .recipe-header, .recipe-meta > span, .strip-row > *, .ingredient-group, .ingredient-list li, .step, .step li, .toddler-box, .tip-box')]
       .map(el => { const b = el.getBoundingClientRect(); return [el.className || el.tagName, Math.round(b.x), Math.round(b.y), Math.round(b.width), Math.round(b.height)].join(' '); }));

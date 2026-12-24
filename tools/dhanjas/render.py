@@ -1,6 +1,7 @@
 """JSON model -> HTML. Recipe pages reproduce the v2 template markup exactly;
 the only additions are a site nav bar and schema.org JSON-LD in <head>."""
 
+from pathlib import Path
 import json
 from fractions import Fraction
 from html import escape
@@ -279,6 +280,16 @@ def scale_control():
             % (steps, e(labels), scale_label(SCALE_STEPS[0])))
 
 
+PHOTOS = Path(__file__).resolve().parents[2] / "assets" / "photos"
+
+
+def photo(slug, thumb=False):
+    """Site path of a recipe's photo, or None. assets/photos/<slug>.webp is the large
+    one on the recipe page; <slug>-thumb.webp is the front-page one."""
+    name = "%s%s.webp" % (slug, "-thumb" if thumb else "")
+    return "assets/photos/" + name if (PHOTOS / name).is_file() else None
+
+
 def recipe_page(recipe, css, standalone=False):
     """Full recipe page from a recipe in either format. `css` is the v2 stylesheet
     text (inlined when standalone, which also drops the site nav, scale markers and
@@ -320,4 +331,8 @@ def recipe_page(recipe, css, standalone=False):
         if SHOW_SCALE_CONTROL:
             nav.append(scale_control())
         nav += ['  <a class="site-nav-cat" href="./?cat=%s">%s</a>' % (e(r["category"]), e(cat)), "</nav>", ""]
-    return "\n".join(head + nav + [recipe_body(r, alts), "", TO_TOP, "</body>", "</html>", ""])
+    body = recipe_body(r, alts)
+    src = None if standalone else photo(r["slug"])
+    if src:
+        body = body.replace("</header>", '</header>\n  <img class="hero-photo" src="%s" alt="%s">' % (src, e(r["title"])), 1)
+    return "\n".join(head + nav + [body, "", TO_TOP, "</body>", "</html>", ""])

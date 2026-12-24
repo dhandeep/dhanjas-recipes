@@ -4,7 +4,7 @@ import json
 from collections import Counter
 
 from .model import CATEGORIES, TAGS, TAG_NAMES, all_text, plain, times
-from .render import EYEBROW, SITE, e
+from .render import EYEBROW, SITE, e, photo
 
 
 def card_data(r):
@@ -58,6 +58,7 @@ def card_html(c):
         '<li class="card%(cls)s" data-slug="%(slug)s">'
         '<a href="%(url)s">'
         '%(status)s'
+        '%(photo)s'
         '<span class="card-cat">%(cat)s</span>'
         '<span class="card-title">%(title)s</span>'
         '<span class="card-sub">%(sub)s</span>'
@@ -66,6 +67,7 @@ def card_html(c):
         '<span class="card-foot">%(time)s</span>'
         "</a></li>"
     ) % {
+        "photo": '<img class="card-photo" src="%s" alt="" loading="lazy">' % photo(c["slug"], True) if photo(c["slug"], True) else "",
         "cls": " card-unavailable" if held else "", "status": '<span class="card-status">Being updated</span>' if held else "",
         "slug": e(c["slug"]), "url": e(c["url"]), "cat": e(c["categoryName"]), "title": e(c["title"]),
         "sub": e(c["subtitle"]), "protein": e(c["protein"]), "chips": chips, "time": time,
