@@ -1,0 +1,180 @@
+{
+  "$schema": "https://recipes.dhanjas.com/schema/recipe.schema.json",
+  "format": 3,
+  "slug": "spinach-corn-paneer-sandwich",
+  "category": "breakfast",
+  "title": "Spinach Corn Protein Sandwich",
+  "subtitle": "Creamy paneer, spinach and corn in crisp grilled bread.",
+  "badges": [
+    "Jain Vegetarian",
+    "Toddler-adapted"
+  ],
+  "labels": [
+    "Paneer · Sandwich"
+  ],
+  "meta": [
+    "Night prep: filling (optional)",
+    "Morning: 20 min",
+    "Makes 2 adult sandwiches + 1 toddler"
+  ],
+  "protein": "~28–32g protein per adult sandwich (paneer + bread)",
+  "nightPrep": null,
+  "ingredientGroups": [
+    {
+      "label": "Filling",
+      "items": [
+        {
+          "id": "paneer",
+          "name": "Paneer, crumbled",
+          "short": "paneer",
+          "amount": "200g",
+          "portions": {
+            "toddler": "40g",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "spinach",
+          "name": "Spinach, finely chopped",
+          "short": "spinach",
+          "amount": "3 cups"
+        },
+        {
+          "id": "corn",
+          "name": "Sweet corn kernels",
+          "short": "corn",
+          "amount": "⅔ cup"
+        },
+        {
+          "id": "yogurt",
+          "name": "Thick Greek yogurt",
+          "short": "yogurt",
+          "amount": "¼ cup"
+        }
+      ]
+    },
+    {
+      "label": "Seasoning",
+      "items": [
+        {
+          "id": "cumin",
+          "name": "Cumin seeds",
+          "short": "cumin seeds",
+          "amount": "½ tsp"
+        },
+        {
+          "id": "hing",
+          "name": "Hing",
+          "short": "hing",
+          "amount": "a pinch"
+        },
+        {
+          "id": "ginger",
+          "name": "Fresh ginger, grated",
+          "short": "ginger",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "amount": "to taste"
+        },
+        {
+          "id": "pepper",
+          "name": "Black pepper (adults)",
+          "short": "black pepper",
+          "amount": "¼ tsp"
+        },
+        {
+          "id": "flakes",
+          "name": "Chili flakes (adults)",
+          "short": "chili flakes",
+          "amount": "½ tsp"
+        }
+      ]
+    },
+    {
+      "label": "To assemble",
+      "items": [
+        {
+          "id": "bread",
+          "name": "High-protein bread (egg-free)",
+          "short": "bread",
+          "amount": "5 slices",
+          "portions": {
+            "toddler": "1 slice",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "cheese",
+          "name": "Mozzarella, shredded",
+          "short": "mozzarella",
+          "amount": "⅓ cup",
+          "portions": {
+            "toddler": "1 tbsp",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "ghee",
+          "name": "Ghee",
+          "short": "ghee",
+          "amount": "2 tsp",
+          "portions": {
+            "tempering": "1 tsp",
+            "grease": "1 tsp",
+            "toddler": "a drop"
+          }
+        },
+        {
+          "id": "chutney",
+          "name": "Coriander-mint chutney (Jain)",
+          "short": "chutney",
+          "amount": "alongside"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "step",
+      "title": "Cook the filling",
+      "items": [
+        "Heat {@ghee:tempering} in a pan on medium; add {@cumin} and let them sizzle",
+        "Add {@hing} and {@ginger}; stir 20 sec",
+        "Add {@corn} and cook 2 min",
+        "Add {@spinach}; cook 3–4 min until the pan is completely dry",
+        "Turn off the heat and cool {2 min}"
+      ]
+    },
+    {
+      "type": "toddler",
+      "label": "Toddler — pull portion here (before pepper and chili)",
+      "items": [
+        "Move a small scoop of the vegetables {3 tbsp} to a bowl",
+        "Mix in {@paneer:toddler} and {@cheese:toddler}",
+        "Fill {@bread:toddler}, folded in half, and toast on low with {@ghee:toddler}",
+        "Cool and cut into strips"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Assemble and toast",
+      "items": [
+        "To the pan add {@paneer:main}, {@yogurt}, {@cheese:main} and {@salt}",
+        "Mix in {@pepper} and {@flakes}",
+        "Lay out {@bread:main|the adult slices}, spread the filling on half and close with the others",
+        "Brush the outsides with {@ghee:grease}",
+        "Toast on a tawa on medium-low 3 min per side, or in the Ninja Crispi at 330°F for 3 min, flip, then 2–3 min",
+        "Cut and serve with {@chutney}"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "Dry spinach keeps the bread crisp. The filling keeps 1 day in the fridge without salt; add salt just before assembling. Check the chutney and bread labels: many store brands aren't Jain."
+    }
+  ]
+}

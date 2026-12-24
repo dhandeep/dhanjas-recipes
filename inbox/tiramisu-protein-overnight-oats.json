@@ -1,0 +1,181 @@
+{
+  "$schema": "https://recipes.dhanjas.com/schema/recipe.schema.json",
+  "format": 3,
+  "slug": "tiramisu-protein-overnight-oats",
+  "category": "breakfast",
+  "title": "Tiramisu Protein Overnight Oats",
+  "subtitle": "Coffee-cocoa oats layered with thick sweet yogurt, ready from the fridge.",
+  "badges": [
+    "Jain Vegetarian",
+    "Toddler-adapted"
+  ],
+  "labels": [
+    "Oats · Make-ahead"
+  ],
+  "meta": [
+    "Night before: 10 min",
+    "Soak: 6 hrs or overnight",
+    "Makes 2 adult jars + 1 toddler jar"
+  ],
+  "protein": "~28g protein per adult jar (whey + Greek yogurt)",
+  "nightPrep": null,
+  "ingredientGroups": [
+    {
+      "label": "Oat base",
+      "items": [
+        {
+          "id": "oats",
+          "name": "Rolled oats",
+          "short": "oats",
+          "amount": "1 cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "chia",
+          "name": "Chia seeds",
+          "short": "chia seeds",
+          "amount": "1 tbsp",
+          "portions": {
+            "toddler": "½ tsp",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "milk",
+          "name": "Milk",
+          "short": "milk",
+          "amount": "1 cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "whey",
+          "name": "Vanilla whey protein",
+          "short": "whey",
+          "amount": "30g"
+        }
+      ]
+    },
+    {
+      "label": "Coffee layer",
+      "items": [
+        {
+          "id": "coffee",
+          "name": "Strong coffee or espresso, cooled",
+          "short": "coffee",
+          "amount": "¼ cup"
+        },
+        {
+          "id": "cocoa",
+          "name": "Unsweetened cocoa powder",
+          "short": "cocoa",
+          "amount": "2 tsp",
+          "portions": {
+            "batter": "1 tsp",
+            "garnish": "1 tsp"
+          }
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "amount": "a pinch"
+        },
+        {
+          "id": "chocolate",
+          "name": "Dark chocolate, shaved",
+          "short": "dark chocolate",
+          "amount": "10g"
+        }
+      ]
+    },
+    {
+      "label": "Cream and toddler",
+      "items": [
+        {
+          "id": "yogurt",
+          "name": "Thick Greek yogurt",
+          "short": "yogurt",
+          "amount": "1 cup",
+          "portions": {
+            "toddler": "¼ cup",
+            "main": "rest"
+          }
+        },
+        {
+          "id": "sugar",
+          "name": "Sugar",
+          "short": "sugar",
+          "amount": "2 tsp"
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "amount": "½ tsp"
+        },
+        {
+          "id": "banana",
+          "name": "Ripe banana, mashed (toddler)",
+          "short": "ripe banana",
+          "amount": "¼ cup",
+          "portions": {
+            "toddler": "¼ cup"
+          }
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "toddler",
+      "label": "Toddler — make her jar first (no coffee, cocoa or whey)",
+      "items": [
+        "In a small jar mix {@oats:toddler}, {@chia:toddler} and {@milk:toddler}",
+        "Stir in {@banana:toddler|mashed banana}",
+        "Top with {@yogurt:toddler}, close and refrigerate",
+        "In the morning, stir well and loosen with a splash of water if thick"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Soak the base",
+      "items": [
+        "In a bowl whisk {@whey} into {@milk:main} until no lumps remain",
+        "Stir in {@oats:main}, {@chia:main} and {@salt}",
+        "Rest 5 min, then stir again to break up any clumps"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Make the two layers",
+      "items": [
+        "Move half of the soaked mixture to a second bowl",
+        "Stir {@coffee} and {@cocoa:batter} into one half",
+        "Leave the other half plain",
+        "Whisk {@yogurt:main} with {@sugar} and {@vanilla}"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Layer and chill",
+      "items": [
+        "Divide the plain mixture between the adult jars",
+        "Add a thin layer of the sweet cream, then the dark mixture",
+        "Finish with the rest of the cream",
+        "Cover and refrigerate at least 6 hrs; keeps 3 days",
+        "Just before eating, dust with {@cocoa:garnish} and scatter {@chocolate}"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "Buy whey, yogurt and chocolate labelled vegetarian, with no gelatin, egg or honey; some whey is made with animal rennet. Taste the cream before adding all the sugar if your whey is sweet."
+    }
+  ]
+}
