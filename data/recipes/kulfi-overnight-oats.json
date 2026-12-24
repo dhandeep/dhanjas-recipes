@@ -18,7 +18,12 @@
     "Makes 2 adult jars + 1 toddler jar"
   ],
   "protein": "~40g protein per adult jar (whey + nuts + yogurt)",
-  "nightPrep": null,
+  "nightPrep": {
+    "label": "Night Before",
+    "items": [
+      "Make all the jars the night before (Steps 1–2); they need at least 6 hrs in the fridge"
+    ]
+  },
   "ingredientGroups": [
     {
       "label": "Oat base",
@@ -88,6 +93,7 @@
   ],
   "tags": [
     "Quick",
+    "Night prep",
     "High-protein"
   ],
   "added": "2026-12-24"
