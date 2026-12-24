@@ -1,5 +1,5 @@
 {
-  "$schema": "https://recipes.dhanjas.com/schema/recipe.schema.json",
+  "$schema": "../../schema/recipe.schema.json",
   "format": 3,
   "slug": "tiramisu-protein-overnight-oats",
   "category": "breakfast",
@@ -23,111 +23,28 @@
     {
       "label": "Oat base",
       "items": [
-        {
-          "id": "oats",
-          "name": "Rolled oats",
-          "short": "oats",
-          "amount": "1 cup",
-          "portions": {
-            "toddler": "¼ cup",
-            "main": "rest"
-          }
-        },
-        {
-          "id": "chia",
-          "name": "Chia seeds",
-          "short": "chia seeds",
-          "amount": "1 tbsp",
-          "portions": {
-            "toddler": "½ tsp",
-            "main": "rest"
-          }
-        },
-        {
-          "id": "milk",
-          "name": "Milk",
-          "short": "milk",
-          "amount": "1 cup",
-          "portions": {
-            "toddler": "¼ cup",
-            "main": "rest"
-          }
-        },
-        {
-          "id": "whey",
-          "name": "Vanilla whey protein",
-          "short": "whey",
-          "amount": "30g"
-        }
+        {"id": "oats", "name": "Rolled oats", "short": "oats", "amount": "1 cup", "portions": {"toddler": "¼ cup", "main": "rest"}},
+        {"id": "chia", "name": "Chia seeds", "short": "chia seeds", "amount": "1 tbsp", "portions": {"toddler": "½ tsp", "main": "rest"}},
+        {"id": "milk", "name": "Milk", "short": "milk", "amount": "1 cup", "portions": {"toddler": "¼ cup", "main": "rest"}},
+        {"id": "whey", "name": "Vanilla whey protein", "short": "whey", "amount": "30g"}
       ]
     },
     {
       "label": "Coffee layer",
       "items": [
-        {
-          "id": "coffee",
-          "name": "Strong coffee or espresso, cooled",
-          "short": "coffee",
-          "amount": "¼ cup"
-        },
-        {
-          "id": "cocoa",
-          "name": "Unsweetened cocoa powder",
-          "short": "cocoa",
-          "amount": "2 tsp",
-          "portions": {
-            "batter": "1 tsp",
-            "garnish": "1 tsp"
-          }
-        },
-        {
-          "id": "salt",
-          "name": "Salt",
-          "short": "salt",
-          "amount": "a pinch"
-        },
-        {
-          "id": "chocolate",
-          "name": "Dark chocolate, shaved",
-          "short": "dark chocolate",
-          "amount": "10g"
-        }
+        {"id": "coffee", "name": "Strong coffee or espresso, cooled", "short": "coffee", "amount": "¼ cup"},
+        {"id": "cocoa", "name": "Unsweetened cocoa powder", "short": "cocoa", "amount": "2 tsp", "portions": {"batter": "1 tsp", "garnish": "1 tsp"}},
+        {"id": "salt", "name": "Salt", "short": "salt", "amount": "a pinch"},
+        {"id": "chocolate", "name": "Dark chocolate, shaved", "short": "dark chocolate", "amount": "10g"}
       ]
     },
     {
       "label": "Cream and toddler",
       "items": [
-        {
-          "id": "yogurt",
-          "name": "Thick Greek yogurt",
-          "short": "yogurt",
-          "amount": "1 cup",
-          "portions": {
-            "toddler": "¼ cup",
-            "main": "rest"
-          }
-        },
-        {
-          "id": "sugar",
-          "name": "Sugar",
-          "short": "sugar",
-          "amount": "2 tsp"
-        },
-        {
-          "id": "vanilla",
-          "name": "Vanilla extract",
-          "short": "vanilla",
-          "amount": "½ tsp"
-        },
-        {
-          "id": "banana",
-          "name": "Ripe banana, mashed (toddler)",
-          "short": "ripe banana",
-          "amount": "¼ cup",
-          "portions": {
-            "toddler": "¼ cup"
-          }
-        }
+        {"id": "yogurt", "name": "Thick Greek yogurt", "short": "yogurt", "amount": "1 cup", "portions": {"toddler": "¼ cup", "main": "rest"}},
+        {"id": "sugar", "name": "Sugar", "short": "sugar", "amount": "2 tsp"},
+        {"id": "vanilla", "name": "Vanilla extract", "short": "vanilla", "amount": "½ tsp"},
+        {"id": "banana", "name": "Ripe banana, mashed (toddler)", "short": "ripe banana", "amount": "¼ cup", "portions": {"toddler": "¼ cup"}}
       ]
     }
   ],
@@ -177,5 +94,10 @@
       "label": "Tip",
       "text": "Buy whey, yogurt and chocolate labelled vegetarian, with no gelatin, egg or honey; some whey is made with animal rennet. Taste the cream before adding all the sugar if your whey is sweet."
     }
-  ]
+  ],
+  "tags": [
+    "Quick",
+    "High-protein"
+  ],
+  "added": "2026-12-24"
 }
