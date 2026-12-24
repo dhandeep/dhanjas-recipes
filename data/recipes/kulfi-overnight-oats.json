@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schema/recipe.schema.json",
+  "format": 3,
+  "slug": "kulfi-overnight-oats",
+  "category": "breakfast",
+  "title": "Kulfi Overnight Oats",
+  "subtitle": "Saffron, cardamom and nuts in a thick, kulfi-style jar.",
+  "badges": [
+    "Jain Vegetarian",
+    "Toddler-adapted"
+  ],
+  "labels": [
+    "Oats · Make-ahead"
+  ],
+  "meta": [
+    "Night before: 10 min",
+    "Soak: 6 hrs or overnight",
+    "Makes 2 adult jars + 1 toddler jar"
+  ],
+  "protein": "~40g protein per adult jar (whey + nuts + yogurt)",
+  "nightPrep": null,
+  "ingredientGroups": [
+    {
+      "label": "Oat base",
+      "items": [
+        {"id": "oats", "name": "Rolled oats", "short": "oats", "amount": "¾ cup", "portions": {"toddler": "¼ cup", "main": "rest"}},
+        {"id": "chia", "name": "Chia seeds", "short": "chia seeds", "amount": "3½ tsp", "portions": {"toddler": "½ tsp", "main": "rest"}},
+        {"id": "milk", "name": "Milk", "short": "milk", "amount": "1¼ cups", "portions": {"toddler": "¼ cup", "main": "rest"}},
+        {"id": "yogurt", "name": "Thick Greek yogurt", "short": "yogurt", "amount": "9 tbsp", "portions": {"toddler": "3 tbsp", "main": "rest"}},
+        {"id": "whey", "name": "Unflavored whey protein", "short": "whey", "amount": "2 scoops"}
+      ]
+    },
+    {
+      "label": "Kulfi flavor",
+      "items": [
+        {"id": "saffron", "name": "Saffron strands", "short": "saffron", "amount": "8"},
+        {"id": "warm-milk", "name": "Warm milk, for saffron", "short": "warm milk", "amount": "2 tbsp"},
+        {"id": "cardamom", "name": "Cardamom pods, seeds only", "short": "cardamom seeds", "amount": "2"},
+        {"id": "honey", "name": "Honey", "short": "honey", "amount": "7 tsp", "portions": {"toddler": "1 tsp", "main": "rest"}}
+      ]
+    },
+    {
+      "label": "Nuts",
+      "items": [
+        {"id": "almonds", "name": "Almonds", "short": "almonds", "amount": "3 tbsp", "portions": {"toddler": "1 tsp", "main": "rest"}},
+        {"id": "pistachios", "name": "Pistachios", "short": "pistachios", "amount": "3 tbsp", "portions": {"toddler": "1 tsp", "main": "rest"}},
+        {"id": "cashews", "name": "Cashews", "short": "cashews", "amount": "3 tbsp", "portions": {"toddler": "1 tsp", "main": "rest"}},
+        {"id": "salt", "name": "Salt", "short": "salt", "amount": "a pinch"}
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "step",
+      "title": "Prep saffron and nuts",
+      "items": [
+        "Soak {@saffron} in {@warm-milk} for 5 min",
+        "Grind {@almonds:toddler}, {@pistachios:toddler} and {@cashews:toddler} to a fine powder for her",
+        "Coarsely crush {@almonds:main}, {@pistachios:main} and {@cashews:main}",
+        "Crush {@cardamom} into the adult nuts"
+      ]
+    },
+    {
+      "type": "toddler",
+      "label": "Toddler — make her jar (no whey)",
+      "items": [
+        "Mix {@oats:toddler}, {@chia:toddler} and {@milk:toddler}",
+        "Stir in {@yogurt:toddler}, {@honey:toddler} and her fine nut powder",
+        "Add a few drops of the golden infusion, cover and chill"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Mix and chill",
+      "items": [
+        "Whisk {@whey} into {@milk:main} until smooth",
+        "Stir in {@oats:main}, {@chia:main} and {@yogurt:main}",
+        "Add {@honey:main}, {@salt}, the crushed nuts and the golden infusion",
+        "Divide between two jars",
+        "Cover and chill at least 6 hrs; keeps 3 days"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "For a firmer, colder kulfi feel, freeze the jar for 30 min before eating."
+    }
+  ],
+  "tags": [
+    "Quick",
+    "High-protein"
+  ],
+  "added": "2026-12-24"
+}
