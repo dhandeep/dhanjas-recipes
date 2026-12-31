@@ -1,0 +1,215 @@
+{
+  "$schema": "../../schema/recipe.schema.json",
+  "format": 3,
+  "slug": "high-fiber-idli",
+  "category": "breakfast",
+  "title": "High-Fiber Idli",
+  "subtitle": "Soft steamed idlis from rice, ragi, eight dals and legumes, nuts, chia and flax.",
+  "badges": [
+    "Jain Vegetarian"
+  ],
+  "labels": [
+    "Idli · Mixed Dal"
+  ],
+  "meta": [
+    "Soak: overnight, 10–12 hr",
+    "Ferment: 8–12 hr",
+    "Grind + steam: 45 min",
+    "Makes 22–24 idlis"
+  ],
+  "protein": "~14–15g protein per adult serving (4 idlis, before sambar)",
+  "nightPrep": {
+    "label": "Night Before",
+    "items": [
+      "In a very large bowl, combine {@idli-rice}, {@ragi}, {@fenugreek}, {@peanuts} and {@almonds}",
+      "Add {@urad}, {@toor}, {@chana-dal} and {@moong}",
+      "Add {@green-peas}, {@horse-gram}, {@chickpeas} and {@black-chana}",
+      "Rinse 3–4 times, cover by 3 inches with cold water and soak {10–12 hr}; for a soak up to 24 hr, keep the bowl in the fridge"
+    ]
+  },
+  "ingredientGroups": [
+    {
+      "label": "Grains, Nuts & Seeds (soak)",
+      "items": [
+        {
+          "id": "idli-rice",
+          "name": "Idli rice",
+          "short": "idli rice",
+          "amount": "1 cup"
+        },
+        {
+          "id": "ragi",
+          "name": "Whole ragi (finger millet)",
+          "short": "whole ragi",
+          "amount": "¼ cup"
+        },
+        {
+          "id": "fenugreek",
+          "name": "Fenugreek (methi) seeds",
+          "short": "fenugreek seeds",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "peanuts",
+          "name": "Raw peanuts",
+          "short": "peanuts",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "almonds",
+          "name": "Almonds",
+          "short": "almonds",
+          "amount": "12"
+        }
+      ]
+    },
+    {
+      "label": "Split Dals (soak)",
+      "items": [
+        {
+          "id": "urad",
+          "name": "Split black urad dal, skin on",
+          "short": "split black urad dal",
+          "amount": "½ cup"
+        },
+        {
+          "id": "toor",
+          "name": "Toor dal",
+          "short": "toor dal",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "chana-dal",
+          "name": "Chana dal (gram dal)",
+          "short": "chana dal",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "moong",
+          "name": "Green moong dal, skin on",
+          "short": "green moong dal",
+          "amount": "2 tbsp"
+        }
+      ]
+    },
+    {
+      "label": "Whole Legumes (soak)",
+      "items": [
+        {
+          "id": "green-peas",
+          "name": "Dried green peas",
+          "short": "dried green peas",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "horse-gram",
+          "name": "Horse gram (kulthi)",
+          "short": "horse gram",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "chickpeas",
+          "name": "White chickpeas (kabuli chana)",
+          "short": "white chickpeas",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "black-chana",
+          "name": "Black chana (kala chana)",
+          "short": "black chana",
+          "amount": "2 tbsp"
+        }
+      ]
+    },
+    {
+      "label": "Batter & Serving",
+      "items": [
+        {
+          "id": "water",
+          "name": "Cold water, for the batter",
+          "short": "cold water",
+          "amount": "1½ cups",
+          "portions": {
+            "grind": "1¼ cups",
+            "adjust": "rest"
+          }
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "amount": "1½ tsp"
+        },
+        {
+          "id": "flax",
+          "name": "Ground flaxseed",
+          "short": "ground flaxseed",
+          "amount": "1 tbsp"
+        },
+        {
+          "id": "chia",
+          "name": "Chia seeds",
+          "short": "chia seeds",
+          "amount": "1 tbsp"
+        },
+        {
+          "id": "ghee",
+          "name": "Ghee",
+          "short": "ghee",
+          "amount": "1½ tsp"
+        },
+        {
+          "id": "sambar",
+          "name": "Jain sambar or chutney",
+          "short": "Jain sambar or chutney",
+          "amount": "alongside"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "type": "step",
+      "title": "Grind and ferment",
+      "items": [
+        "Drain the soaked mix and discard the soaking liquid",
+        "Grind in 2–3 loads with {@water:grind}, sharing it between loads, until smooth with only a fine, semolina-like grain",
+        "Aim for a thick batter that falls off the spoon in ribbons",
+        "Tip into a pot or Instant Pot insert no more than half full; mix in {@salt} with a clean hand for 1 min",
+        "Cover loosely and ferment until puffy, bubbly and pleasantly sour: {8–12 hr} on Instant Pot Yogurt (Normal), or 4–6 hr in a very warm kitchen"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Add the seeds and fill the moulds",
+      "items": [
+        "Gently fold {@flax} and {@chia} into the fermented batter; rest {10 min} while the seeds swell",
+        "Loosen with {@water:adjust}, a spoonful at a time, only until it is back to a thick, pourable batter",
+        "Bring {=1 inch} of water to a boil in the steamer",
+        "Brush the moulds with {@ghee}, or line them with a damp idli cloth",
+        "Fill each mould with {=~3 tbsp} batter"
+      ]
+    },
+    {
+      "type": "step",
+      "title": "Steam and serve",
+      "items": [
+        "Lower the rack over boiling water, cover and steam on medium-high {12–14 min}, until a toothpick comes out clean",
+        "In the Instant Pot: use Steam mode with the valve on Venting and time it on your phone",
+        "Rest {5 min} off the heat, then release with a wet spoon or peel off the cloth",
+        "Repeat with the remaining batter; serve hot with {@sambar}",
+        "Keeps 3 days in the fridge as batter or idlis; idlis freeze 1 month. Re-steam, or microwave under a damp towel for 45 sec"
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Tip",
+      "text": "Keep flax and chia at these amounts, and add them after fermenting: more makes idlis dense and gummy. Fenugreek goes in the soak, where it helps the batter ferment and stay soft. No whole ragi → use the same amount of ragi flour, whisked in after grinding."
+    }
+  ],
+  "tags": [
+    "Night prep",
+    "Instant Pot"
+  ],
+  "added": "2026-12-30"
+}
